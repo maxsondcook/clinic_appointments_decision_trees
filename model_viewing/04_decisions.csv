@@ -1,0 +1,3 @@
+appointment,lead_time_days,prior_no_shows,age,distance_miles,sms_reminder,new_patient,appointment_hour,prediction,decision,leaf_id,leaf_training_no_show_rate
+D,21,1,27,9.5,0,1,15,no-show,overbook,4,0.558
+E,3,0,61,2.0,1,0,9,show,hold,6,0.036

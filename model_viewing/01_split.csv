@@ -1,0 +1,4 @@
+set,appointments,no_shows,checked_in,no_show_rate
+Full data,400,91,309,0.2275
+Training (70%),280,64,216,0.2286
+Test (30%),120,27,93,0.225

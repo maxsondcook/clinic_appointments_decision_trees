@@ -1,0 +1,3 @@
+policy,TN,FP,FN,TP,total_on_test,per_appointment,assumed_annual_appointments,per_year
+Baseline,93,0,27,0,-3240,-27.0,5000,-135000.0
+v1,86,7,7,20,-1260,-10.5,5000,-52500.0

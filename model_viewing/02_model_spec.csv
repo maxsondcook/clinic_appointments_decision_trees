@@ -1,0 +1,10 @@
+item,choice
+Outcome,no_show (no-show vs checked-in)
+Model,Classification decision tree (v1)
+Features offered,"lead_time_days, prior_no_shows, age, distance_miles, sms_reminder, new_patient, appointment_hour"
+Features the tree splits on,"prior_no_shows, sms_reminder"
+max_depth,3
+min_samples_leaf,15
+Depth reached,3
+Leaves,5
+Training rows,280
